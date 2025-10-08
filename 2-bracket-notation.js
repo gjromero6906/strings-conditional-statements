@@ -9,8 +9,8 @@ const message = 'Hello there!';
 
 console.log(message[0]);  // Output: H
 console.log(message[4]);  // Output: o
-console.log(message[5]);  // Output: ???
-console.log(message[11]); // Output: ???
+console.log(message[5]);  // Output: space
+console.log(message[11]); // Output: !
 
 
 // undefined is returned if the index is invalid

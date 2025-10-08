@@ -1,6 +1,6 @@
 console.log("This is a string!");
 console.log('!@#$%^&*()1234556'); // <-- also a string
-
+//these all work for "" '' and ``
 console.log("The robot said, \"beep boop bop\"");
 // Output: The robot said "beep boop bop"
 
